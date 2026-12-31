@@ -1,0 +1,109 @@
+# Compila el ejecutable y publica la version indicada en RELEASE_TAG.
+# (No usar VERSION: .NET la toma como version del programa y la compilacion falla.)
+# Si esa version ya esta publicada desde este historial, no hace nada: para publicar otra, cambia RELEASE_TAG.
+name: Release
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+env:
+  RELEASE_TAG: v1.0.0
+  RELEASE_TITLE: OCTOPATH TRAVELER Tracker 1.0
+  EXE: dist/OctopathTraveler-Tracker.exe
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      publish: ${{ steps.check.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - id: check
+        run: |
+          if git merge-base --is-ancestor "refs/tags/$RELEASE_TAG" HEAD; then
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  release:
+    needs: check
+    if: needs.check.outputs.publish == 'true'
+    runs-on: windows-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 9.0.x
+
+      - name: Build
+        run: >
+          dotnet publish OctopathTraveler/OctopathTraveler.csproj -c Release -f net9.0-windows7.0
+          -r win-x64 --self-contained true -p:PublishSingleFile=true
+          -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true
+          -p:PublishFileExtension=.exe -o dist
+
+      - name: Check that it starts
+        run: |
+          $p = Start-Process $env:EXE -PassThru
+          Start-Sleep 15
+          if ($p.HasExited) { throw "The program closed with code $($p.ExitCode)" }
+          Stop-Process -Id $p.Id -Force
+          if (Get-ChildItem -Recurse -Filter exception.log) { throw 'The program wrote exception.log' }
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $notes = @'
+          Primera versión pública. / First public release.
+
+          **Español**
+
+          Tracker para completar al 100 % OCTOPATH TRAVELER en Steam: seguimiento en vivo, perdibles, mapas con cofres, misiones, dónde conseguir cada objeto y modo compacto sobre el juego. En nueve idiomas. Es solo de consulta y no modifica tu partida.
+
+          Descarga `OctopathTraveler-Tracker.exe` y ábrelo; no hay que instalar nada ni cargar o subir ningún archivo. Marca *Seguimiento en vivo* y el programa detecta automáticamente la partida que tienes abierta en el juego o, si está cerrado, la guardada más reciente. No está firmado, así que Windows puede mostrar un aviso.
+
+          **English**
+
+          A tracker to 100% OCTOPATH TRAVELER on Steam: live tracking, missables, maps with chests, quests, where to get every item, and a compact mode on top of the game. Nine languages. It is read-only and does not modify your save.
+
+          Download `OctopathTraveler-Tracker.exe` and open it; there is nothing to install and no file to load or upload. Turn on *Live tracking* and the program finds by itself the game you are playing or, if the game is closed, your most recent save. It is not signed, so Windows may show a warning.
+
+          🤖 **Hecho con IA:** las mejoras de esta versión se programaron con **Claude**, la IA de Anthropic, dirigidas y probadas por Teriforge. El programa original en el que se basa es obra de sus autores.
+
+          🤖 **AI-made:** the improvements in this version were coded with **Claude**, Anthropic's AI, directed and tested by Teriforge. The original program it builds on is the work of its own authors.
+
+          El ejecutable lo compila GitHub a partir del código de este repositorio. / The executable is built by GitHub from the code in this repository.
+
+          **SHA-256**
+
+          ```
+          __SHA256__
+          ```
+          '@
+          $hash = (Get-FileHash $env:EXE -Algorithm SHA256).Hash
+          $notes.Replace('__SHA256__', $hash) | Set-Content notes.md -Encoding utf8
+          # The tag always points to this commit; an existing release is updated in place.
+          git tag -f $env:RELEASE_TAG $env:GITHUB_SHA
+          git push -f origin "refs/tags/$env:RELEASE_TAG"
+          if ($LASTEXITCODE -ne 0) { throw 'The tag was not updated' }
+          gh release view $env:RELEASE_TAG | Out-Null
+          if ($LASTEXITCODE -eq 0) {
+            gh release upload $env:RELEASE_TAG $env:EXE --clobber
+            if ($LASTEXITCODE -ne 0) { throw 'The executable was not uploaded' }
+            gh release edit $env:RELEASE_TAG --title $env:RELEASE_TITLE --notes-file notes.md
+          } else {
+            gh release create $env:RELEASE_TAG $env:EXE --verify-tag --title $env:RELEASE_TITLE --notes-file notes.md
+          }
+          if ($LASTEXITCODE -ne 0) { throw 'The release was not published' }

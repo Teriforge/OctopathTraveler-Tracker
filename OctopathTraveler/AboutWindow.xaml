@@ -1,0 +1,56 @@
+﻿<Window x:Class="OctopathTraveler.AboutWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OctopathTraveler"
+        xmlns:properties="clr-namespace:OctopathTraveler.Properties"
+        mc:Ignorable="d"
+        Title="{x:Static properties:Resources.AboutTitle}" SizeToContent="Height" Width="520" MinWidth="300" MinHeight="160" WindowStartupLocation="CenterScreen">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Margin="4">
+            <TextBlock FontWeight="Bold" FontSize="16" Margin="5,4,5,2" TextWrapping="Wrap" Text="{x:Static properties:Resources.MainWindowTitle}"/>
+            <DockPanel>
+                <Label Margin="0,0,-6,0" Content="{x:Static properties:Resources.AboutCreator}"/>
+                <Label MouseDown="LabelBase3_MouseDown">
+                    <TextBlock TextWrapping="Wrap" TextDecorations="Underline">カメムシ (turtle-insect)</TextBlock>
+                </Label>
+            </DockPanel>
+            <DockPanel>
+                <Label Margin="0,0,-6,0" Content="{x:Static properties:Resources.AboutModifiedBy}"/>
+                <Label MouseDown="LabelBase2_MouseDown">
+                    <TextBlock TextWrapping="Wrap" TextDecorations="Underline">SUDALV92</TextBlock>
+                </Label>
+            </DockPanel>
+            <DockPanel>
+                <Label Margin="0,0,-6,0" Content="{x:Static properties:Resources.AboutModifiedBy}"/>
+                <Label MouseDown="LabelBase1_MouseDown">
+                    <TextBlock TextWrapping="Wrap" TextDecorations="Underline">LoneWindG</TextBlock>
+                </Label>
+            </DockPanel>
+            <DockPanel>
+                <Label Margin="0,0,-6,0" Content="{x:Static properties:Resources.AboutImprovedBy}"/>
+                <Label FontWeight="Bold">Teriforge</Label>
+            </DockPanel>
+            <DockPanel>
+                <Label x:Name="LabelSource1" Margin="0,0,-6,0"/>
+                <Label MouseDown="LabelDataSource1_MouseDown">
+                    <TextBlock TextWrapping="Wrap" TextDecorations="Underline">Octopath Traveler Resource - Google Sheets</TextBlock>
+                </Label>
+            </DockPanel>
+            <DockPanel>
+                <Label x:Name="LabelSource2" Margin="0,0,-6,0"/>
+                <Label MouseDown="LabelDataSource2_MouseDown">
+                    <TextBlock TextWrapping="Wrap" TextDecorations="Underline">Octopath Traveler : TreasureStates - Google Sheets</TextBlock>
+                </Label>
+            </DockPanel>
+            <DockPanel>
+                <Label x:Name="LabelSource3" Margin="0,0,-6,0"/>
+                <Label MouseDown="LabelDataSource3_MouseDown">
+                    <TextBlock TextWrapping="Wrap" TextDecorations="Underline">Octopath Traveler : MONSTERS ID LIST - Google Sheets</TextBlock>
+                </Label>
+            </DockPanel>
+            <Button FontWeight="Bold" Content="{x:Static properties:Resources.ReportIssues}" MinWidth="150" Padding="10,2" Margin="0,4,0,8" HorizontalAlignment="Center" Click="ButtonReportIssues_Click"/>
+        </StackPanel>
+    </ScrollViewer>
+</Window>

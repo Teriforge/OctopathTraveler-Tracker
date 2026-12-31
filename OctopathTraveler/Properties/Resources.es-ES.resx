@@ -1,0 +1,1243 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BasicAchievementProgress" xml:space="preserve">
+    <value>🏆Progreso de logros:</value>
+  </data>
+  <data name="BasicBattleCount" xml:space="preserve">
+    <value>Batallas</value>
+  </data>
+  <data name="BasicEscapeCount" xml:space="preserve">
+    <value>Huidas</value>
+  </data>
+  <data name="BasicHero" xml:space="preserve">
+    <value>Protagonista</value>
+  </data>
+  <data name="BasicHiddenPointCount" xml:space="preserve">
+    <value>Ojo de lince</value>
+  </data>
+  <data name="BasicItemFlag" xml:space="preserve">
+    <value>Coleccionista</value>
+  </data>
+  <data name="BasicMoney" xml:space="preserve">
+    <value>Dinero</value>
+  </data>
+  <data name="BasicPlayTime" xml:space="preserve">
+    <value>Tiempo de juego</value>
+  </data>
+  <data name="BasicSaveDate" xml:space="preserve">
+    <value>Fecha de guardado</value>
+  </data>
+  <data name="BasicTreasureCount" xml:space="preserve">
+    <value>Cazatesoros</value>
+  </data>
+  <data name="ButtonExport" xml:space="preserve">
+    <value>Exportar</value>
+  </data>
+  <data name="ItemAccessory" xml:space="preserve">
+    <value>Accesorio</value>
+  </data>
+  <data name="ItemAccessory1" xml:space="preserve">
+    <value>Accesorio 1</value>
+  </data>
+  <data name="ItemAccessory2" xml:space="preserve">
+    <value>Accesorio 2</value>
+  </data>
+  <data name="ItemAxe" xml:space="preserve">
+    <value>Hacha</value>
+  </data>
+  <data name="ItemBody" xml:space="preserve">
+    <value>Cuerpo</value>
+  </data>
+  <data name="ItemBow" xml:space="preserve">
+    <value>Arco</value>
+  </data>
+  <data name="ItemChoiceCancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="ItemDagger" xml:space="preserve">
+    <value>Daga</value>
+  </data>
+  <data name="ItemDark" xml:space="preserve">
+    <value>Oscur.</value>
+  </data>
+  <data name="ItemFire" xml:space="preserve">
+    <value>Fuego</value>
+  </data>
+  <data name="ItemHead" xml:space="preserve">
+    <value>Cabeza</value>
+  </data>
+  <data name="ItemIce" xml:space="preserve">
+    <value>Hielo</value>
+  </data>
+  <data name="ItemKnowledge" xml:space="preserve">
+    <value>Conocimiento</value>
+  </data>
+  <data name="ItemLance" xml:space="preserve">
+    <value>Lanza</value>
+  </data>
+  <data name="ItemLight" xml:space="preserve">
+    <value>Luz</value>
+  </data>
+  <data name="ItemMaterial" xml:space="preserve">
+    <value>Material</value>
+  </data>
+  <data name="ItemRod" xml:space="preserve">
+    <value>Báculo</value>
+  </data>
+  <data name="ItemShield" xml:space="preserve">
+    <value>Escudo</value>
+  </data>
+  <data name="ItemSword" xml:space="preserve">
+    <value>Espada</value>
+  </data>
+  <data name="ItemThunder" xml:space="preserve">
+    <value>Rayo</value>
+  </data>
+  <data name="ItemValuable" xml:space="preserve">
+    <value>Valioso</value>
+  </data>
+  <data name="ItemWind" xml:space="preserve">
+    <value>Viento</value>
+  </data>
+  <data name="MainWindowTitle" xml:space="preserve">
+    <value>OCTOPATH TRAVELER Tracker</value>
+  </data>
+  <data name="MeaageSaveFail" xml:space="preserve">
+    <value>Error al guardar</value>
+  </data>
+  <data name="MenuAbout" xml:space="preserve">
+    <value>Acerca _de</value>
+  </data>
+  <data name="MenuExit" xml:space="preserve">
+    <value>_Salir</value>
+  </data>
+  <data name="MenuExportInfoExcel" xml:space="preserve">
+    <value>Exportar el Excel de información integrado...</value>
+  </data>
+  <data name="MenuFile" xml:space="preserve">
+    <value>_Archivo</value>
+  </data>
+  <data name="MenuFileOpen" xml:space="preserve">
+    <value>A_brir</value>
+  </data>
+  <data name="MessageLoadSuccess" xml:space="preserve">
+    <value>Cargado correctamente</value>
+  </data>
+  <data name="MessageSaveSuccess" xml:space="preserve">
+    <value>Guardado correctamente</value>
+  </data>
+  <data name="TabItemBasic" xml:space="preserve">
+    <value>Básico</value>
+  </data>
+  <data name="TabItemCharacter" xml:space="preserve">
+    <value>Personajes</value>
+  </data>
+  <data name="TabItemItemInventory" xml:space="preserve">
+    <value>🏆Coleccionista</value>
+  </data>
+  <data name="TabItemParty" xml:space="preserve">
+    <value>Grupo</value>
+  </data>
+  <data name="TabItemPlaces" xml:space="preserve">
+    <value>🏆Lugares</value>
+  </data>
+  <data name="TabItemPlacesWarning" xml:space="preserve">
+    <value>Puede que a algunos lugares de esta página les falte el nombre y que algunos ID no existan; probablemente se abandonaron durante el desarrollo del juego.</value>
+  </data>
+  <data name="TabItemTameMonster" xml:space="preserve">
+    <value>Bestias domadas</value>
+  </data>
+  <data name="TabItemTreasure" xml:space="preserve">
+    <value>🏆Cofres y ocultos</value>
+  </data>
+  <data name="TabItemWeak" xml:space="preserve">
+    <value>🏆Debilidades</value>
+  </data>
+  <data name="TreasureStatesChest" xml:space="preserve">
+    <value>Cofres</value>
+  </data>
+  <data name="TreasureStatesHiddenItem" xml:space="preserve">
+    <value>Ocultos</value>
+  </data>
+  <data name="TreasureStatesSummation" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="BasicAchievementTip" xml:space="preserve">
+    <value>Datos de tu partida, solo para consultar (no se pueden cambiar).
+(Los juegos de Nintendo Switch no tienen sistema de logros, así que la partida puede no contener estadísticas de logros.)</value>
+  </data>
+  <data name="ExceptionCaption" xml:space="preserve">
+    <value>Error del programa</value>
+  </data>
+  <data name="ExceptionHeader" xml:space="preserve">
+    <value>Se produjo una excepción durante la ejecución. Pulsa &quot;Aceptar&quot; para informar del error.</value>
+  </data>
+  <data name="MenuLanguage" xml:space="preserve">
+    <value>_Idioma</value>
+  </data>
+  <data name="TabItemItemInventoryTip" xml:space="preserve">
+    <value>Consejo para el logro Coleccionista
+Conocimiento: no hace falta conseguirlos.
+Valiosos: de 325/326/327 solo necesitas uno de ellos; de 311/312 puede que solo necesites uno.</value>
+  </data>
+  <data name="TabItemZone" xml:space="preserve">
+    <value>📍Zona</value>
+  </data>
+  <data name="ZoneCurrent" xml:space="preserve">
+    <value>Zona actual:</value>
+  </data>
+  <data name="ZoneUnknown" xml:space="preserve">
+    <value>(desconocida - abre una partida)</value>
+  </data>
+  <data name="ZoneGoToCurrent" xml:space="preserve">
+    <value>Ir a la zona actual</value>
+  </data>
+  <data name="ZoneGameRunning" xml:space="preserve">
+    <value>🟢 Juego abierto</value>
+  </data>
+  <data name="ZoneGameNotRunning" xml:space="preserve">
+    <value>⚪ Juego cerrado</value>
+  </data>
+  <data name="ZoneLiveTracking" xml:space="preserve">
+    <value>Seguimiento en vivo (memoria del juego o autoguardado)</value>
+  </data>
+  <data name="ZoneLiveTrackingTip" xml:space="preserve">
+    <value>Con el juego abierto, el programa lee su memoria cada 2 segundos (solo lectura) y muestra el estado real del momento. Si no encuentra el juego usa la partida: el juego la escribe (SaveData0 = autoguardado) al cambiar de mapa, y el programa recarga la partida escrita más recientemente en la carpeta y salta a la zona en la que estás.
+El programa nunca modifica tu partida.</value>
+  </data>
+  <data name="ZoneOpenLatestSave" xml:space="preserve">
+    <value>Abrir la partida más reciente</value>
+  </data>
+  <data name="ZoneLiveUpdated" xml:space="preserve">
+    <value>Actualizado {0:T} desde {1}</value>
+  </data>
+  <data name="ZoneLiveWatching" xml:space="preserve">
+    <value>Vigilando {0}</value>
+  </data>
+  <data name="ZoneLiveNoSave" xml:space="preserve">
+    <value>No se encontró la carpeta de partidas de Steam (Documentos\My Games\Octopath_Traveler). Abre una partida manualmente primero.</value>
+  </data>
+  <data name="ZonePendingOnly" xml:space="preserve">
+    <value>Solo zonas con cosas pendientes</value>
+  </data>
+  <data name="ZoneSearch" xml:space="preserve">
+    <value>Buscar:</value>
+  </data>
+  <data name="ZoneChests" xml:space="preserve">
+    <value>Cofres:</value>
+  </data>
+  <data name="ZoneHidden" xml:space="preserve">
+    <value>Objetos ocultos:</value>
+  </data>
+  <data name="ZoneEnemiesStrategist" xml:space="preserve">
+    <value>Debilidades de enemigos (Estratega):</value>
+  </data>
+  <data name="ZoneMissablesHeader" xml:space="preserve">
+    <value>⚠ Perdibles y PNJ importantes</value>
+  </data>
+  <data name="ZoneEnemiesHeader" xml:space="preserve">
+    <value>Enemigos de esta zona</value>
+  </data>
+  <data name="ZoneChestContentsHeader" xml:space="preserve">
+    <value>Contenido de los cofres (toda la zona)</value>
+  </data>
+  <data name="ZoneHiddenContentsHeader" xml:space="preserve">
+    <value>Objetos ocultos (toda la zona)</value>
+  </data>
+  <data name="ZoneContentsTip" xml:space="preserve">
+    <value>La partida solo guarda cuántos cofres / objetos ocultos de cada zona tienes, no cuáles, así que las listas muestran todo lo que contiene la zona. Rojo = perdible o limitado. Datos: hoja comunitaria &quot;Octopath Traveler Resource&quot;.</value>
+  </data>
+  <data name="ZoneNone" xml:space="preserve">
+    <value>-</value>
+  </data>
+  <data name="ZoneMissingCount" xml:space="preserve">
+    <value>(te faltan {0})</value>
+  </data>
+  <data name="ZonePendingCount" xml:space="preserve">
+    <value>{0} pendientes</value>
+  </data>
+  <data name="ZoneDataFromParent" xml:space="preserve">
+    <value>Las listas de objetos de esta área están incluidas en &quot;{0}&quot;.</value>
+  </data>
+  <data name="ZoneKindNpc" xml:space="preserve">
+    <value>PNJ:</value>
+  </data>
+  <data name="ZoneKindNpcMissable" xml:space="preserve">
+    <value>PNJ ⚠:</value>
+  </data>
+  <data name="ZoneKindEnemy" xml:space="preserve">
+    <value>Enemigo ⚠:</value>
+  </data>
+  <data name="ZoneKindSteal" xml:space="preserve">
+    <value>Robar ⚠:</value>
+  </data>
+  <data name="ZoneEnemyBoss" xml:space="preserve">
+    <value>Jefe</value>
+  </data>
+  <data name="ZoneEnemyMiniBoss" xml:space="preserve">
+    <value>Minijefe</value>
+  </data>
+  <data name="ZoneEnemyNormal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="ZoneEnemyNotRequired" xml:space="preserve">
+    <value>(no cuenta)</value>
+  </data>
+  <data name="ZoneColName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="ZoneColKind" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="ZoneColLevels" xml:space="preserve">
+    <value>Niveles de zona</value>
+  </data>
+  <data name="ZoneColWeakness" xml:space="preserve">
+    <value>Debilidades</value>
+  </data>
+  <data name="ZoneColSteal" xml:space="preserve">
+    <value>Robar / Botín</value>
+  </data>
+  <data name="MissableEnemyNote" xml:space="preserve">
+    <value>PERDIBLE: solo aparece en estos niveles de zona: {0}. Desaparece cuando la historia sube el nivel de la zona, así que descubre todas sus debilidades antes.</value>
+  </data>
+  <data name="MissableStealNote" xml:space="preserve">
+    <value>Robo perdible a un jefe: róbale «{0}» a {1} en el combate del {2}, en {3}. Solo se puede robar en ese combate, que no se repite: si lo derrotas sin robárselo, lo pierdes para siempre. Lleva a Therion (o a alguien con Ladrón como segunda profesión), roba antes de rematarlo y guarda la partida antes del combate.</value>
+  </data>
+  <data name="MissableNpcNote" xml:space="preserve">
+    <value>{0} en {1}. {2}</value>
+  </data>
+  <data name="MissableDefaultNote" xml:space="preserve">
+    <value>Perdible (ver guía)</value>
+  </data>
+  <data name="FilterLabel" xml:space="preserve">
+    <value>Filtro:</value>
+  </data>
+  <data name="FilterAll" xml:space="preserve">
+    <value>Todos</value>
+  </data>
+  <data name="FilterCompleted" xml:space="preserve">
+    <value>Completados</value>
+  </data>
+  <data name="FilterUncompleted" xml:space="preserve">
+    <value>Pendientes</value>
+  </data>
+  <data name="FilterMissable" xml:space="preserve">
+    <value>⚠ Perdibles</value>
+  </data>
+  <data name="FilterMissableUncompleted" xml:space="preserve">
+    <value>⚠ Perdibles pendientes</value>
+  </data>
+  <data name="FilterGot" xml:space="preserve">
+    <value>Obtenidos</value>
+  </data>
+  <data name="FilterNotGot" xml:space="preserve">
+    <value>No obtenidos</value>
+  </data>
+  <data name="FilterMissableNotGot" xml:space="preserve">
+    <value>⚠ Perdibles no obtenidos</value>
+  </data>
+  <data name="FilterWithMissable" xml:space="preserve">
+    <value>⚠ Con perdibles</value>
+  </data>
+  <data name="WeakSearchTip" xml:space="preserve">
+    <value>Buscar por nombre de enemigo o zona</value>
+  </data>
+  <data name="ColumnLocation" xml:space="preserve">
+    <value>Ubicación</value>
+  </data>
+  <data name="MissableLegend" xml:space="preserve">
+    <value>Filas en rojo = perdibles</value>
+  </data>
+  <data name="SummaryStrategist" xml:space="preserve">
+    <value>Estratega</value>
+  </data>
+  <data name="SummaryTreasure" xml:space="preserve">
+    <value>Cazatesoros</value>
+  </data>
+  <data name="SummaryEagle" xml:space="preserve">
+    <value>Ojo de lince</value>
+  </data>
+  <data name="SummaryCollector" xml:space="preserve">
+    <value>Coleccionista</value>
+  </data>
+  <data name="SummaryPlaces" xml:space="preserve">
+    <value>Lugares</value>
+  </data>
+  <data name="SummaryMissableEnemies" xml:space="preserve">
+    <value>Enemigos perdibles</value>
+  </data>
+  <data name="SummaryMissableItems" xml:space="preserve">
+    <value>Objetos perdibles</value>
+  </data>
+  <data name="ZoneMemoryNotFound" xml:space="preserve">
+    <value>No se encontraron los datos en la memoria del juego (¿pantalla de título?): usando el autoguardado.</value>
+  </data>
+  <data name="ZoneMemoryUpdated" xml:space="preserve">
+    <value>🎮 Leyendo la memoria del juego · actualizado {0:T}</value>
+  </data>
+  <data name="ZoneGameMemory" xml:space="preserve">
+    <value>🎮 Juego abierto (leyendo memoria)</value>
+  </data>
+  <data name="ZoneSourceMemory" xml:space="preserve">
+    <value>🎮 En vivo: memoria del juego</value>
+  </data>
+  <data name="ZoneSourceAutosave" xml:space="preserve">
+    <value>💾 En vivo: autoguardado</value>
+  </data>
+  <data name="ZoneSourceFile" xml:space="preserve">
+    <value>📄 Archivo de partida (no en vivo)</value>
+  </data>
+  <data name="ZoneCompactMode" xml:space="preserve">
+    <value>🗗 Modo compacto</value>
+  </data>
+  <data name="ZoneCompactModeTip" xml:space="preserve">
+    <value>Ventana pequeña siempre visible con lo que te falta en la zona actual. Usa el juego en modo ventana o sin bordes para que se vea encima.</value>
+  </data>
+  <data name="TrackerTitle" xml:space="preserve">
+    <value>Tracker - zona actual</value>
+  </data>
+  <data name="TrackerTopmost" xml:space="preserve">
+    <value>Siempre visible</value>
+  </data>
+  <data name="ZoneObtainablesHeader" xml:space="preserve">
+    <value>Objetos obtenibles en esta zona</value>
+  </data>
+  <data name="ZoneObtainables" xml:space="preserve">
+    <value>Objetos (Coleccionista):</value>
+  </data>
+  <data name="ZoneOnlyMissing" xml:space="preserve">
+    <value>Solo lo que me falta</value>
+  </data>
+  <data name="ZoneColItem" xml:space="preserve">
+    <value>Objeto</value>
+  </data>
+  <data name="ZoneColMethod" xml:space="preserve">
+    <value>Cómo conseguirlo</value>
+  </data>
+  <data name="ZoneColStatus" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="MethodChest" xml:space="preserve">
+    <value>Cofre</value>
+  </data>
+  <data name="MethodHidden" xml:space="preserve">
+    <value>Objeto oculto</value>
+  </data>
+  <data name="MethodShop" xml:space="preserve">
+    <value>Tienda ({0} hojas)</value>
+  </data>
+  <data name="MethodShopLater" xml:space="preserve">
+    <value>Tienda, stock posterior ({0} hojas)</value>
+  </data>
+  <data name="MethodNpcPurchase" xml:space="preserve">
+    <value>Comprar / robar a {0}</value>
+  </data>
+  <data name="MethodNpcInquire" xml:space="preserve">
+    <value>Objeto oculto: escrutar / preguntar a {0}</value>
+  </data>
+  <data name="MethodNpcChallenge" xml:space="preserve">
+    <value>Desafiar / provocar a {0} (botín)</value>
+  </data>
+  <data name="MethodEnemySteal" xml:space="preserve">
+    <value>Robar / botín de {0}</value>
+  </data>
+  <data name="MethodQuest" xml:space="preserve">
+    <value>Recompensa de la misión: {0}</value>
+  </data>
+  <data name="ItemGot" xml:space="preserve">
+    <value>✔ obtenido</value>
+  </data>
+  <data name="ItemMissing" xml:space="preserve">
+    <value>✖ te falta</value>
+  </data>
+  <data name="ItemNotTracked" xml:space="preserve">
+    <value>-</value>
+  </data>
+  <data name="LeavesUnit" xml:space="preserve">
+    <value>hojas</value>
+  </data>
+  <data name="ZoneQuestsHeader" xml:space="preserve">
+    <value>Misiones secundarias de esta zona</value>
+  </data>
+  <data name="ZoneQuests" xml:space="preserve">
+    <value>Misiones:</value>
+  </data>
+  <data name="ZoneTameHeader" xml:space="preserve">
+    <value>Monstruos domables (Capturar de la Cazadora)</value>
+  </data>
+  <data name="ZoneColStars" xml:space="preserve">
+    <value>Captura</value>
+  </data>
+  <data name="ZoneColSkill" xml:space="preserve">
+    <value>Habilidad al invocar</value>
+  </data>
+  <data name="TameCaptured" xml:space="preserve">
+    <value>capturado ahora</value>
+  </data>
+  <data name="QuestStateNone" xml:space="preserve">
+    <value>No iniciada</value>
+  </data>
+  <data name="QuestStateActive" xml:space="preserve">
+    <value>En curso</value>
+  </data>
+  <data name="QuestStateDone" xml:space="preserve">
+    <value>Completada</value>
+  </data>
+  <data name="QuestSolution" xml:space="preserve">
+    <value>solución {0}</value>
+  </data>
+  <data name="TabItemQuestTracker" xml:space="preserve">
+    <value>📜Misiones secundarias</value>
+  </data>
+  <data name="QuestColTitle" xml:space="preserve">
+    <value>Misión</value>
+  </data>
+  <data name="QuestColZone" xml:space="preserve">
+    <value>Dónde</value>
+  </data>
+  <data name="QuestColNpc" xml:space="preserve">
+    <value>Cliente</value>
+  </data>
+  <data name="QuestColReward" xml:space="preserve">
+    <value>Recompensa</value>
+  </data>
+  <data name="QuestColRequirements" xml:space="preserve">
+    <value>Requisitos / solución</value>
+  </data>
+  <data name="QuestNpcLocations" xml:space="preserve">
+    <value>Dónde están los PNJ</value>
+  </data>
+  <data name="QuestColState" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="FilterNotStarted" xml:space="preserve">
+    <value>No iniciadas</value>
+  </data>
+  <data name="FilterActive" xml:space="preserve">
+    <value>En curso</value>
+  </data>
+  <data name="FilterDone" xml:space="preserve">
+    <value>Completadas</value>
+  </data>
+  <data name="FilterNotDone" xml:space="preserve">
+    <value>Sin completar</value>
+  </data>
+  <data name="SummaryQuests" xml:space="preserve">
+    <value>Misiones</value>
+  </data>
+  <data name="QuestsTip" xml:space="preserve">
+    <value>Los nombres, su posición en la partida y las recompensas vienen de los archivos del juego; los requisitos y soluciones, de la hoja comunitaria (en inglés). El estado se lee de la partida (o en vivo del juego).</value>
+  </data>
+  <data name="TrackerMissingItems" xml:space="preserve">
+    <value>Objetos por conseguir aquí</value>
+  </data>
+  <data name="TrackerQuests" xml:space="preserve">
+    <value>Misiones aquí</value>
+  </data>
+  <data name="TrackerTame" xml:space="preserve">
+    <value>Domables aquí</value>
+  </data>
+  <data name="ChestLocked" xml:space="preserve">
+    <value>cerrado con llave</value>
+  </data>
+  <data name="TrackerSettingsTitle" xml:space="preserve">
+    <value>Configuración del modo compacto</value>
+  </data>
+  <data name="TrackerLayoutHeader" xml:space="preserve">
+    <value>Diseño</value>
+  </data>
+  <data name="TrackerLayoutSingle" xml:space="preserve">
+    <value>Una ventana con todo</value>
+  </data>
+  <data name="TrackerLayoutSeparate" xml:space="preserve">
+    <value>Una ventana por sección</value>
+  </data>
+  <data name="TrackerLayoutTabs" xml:space="preserve">
+    <value>Una ventana con pestañas</value>
+  </data>
+  <data name="TrackerSectionsHeader" xml:space="preserve">
+    <value>Secciones a mostrar</value>
+  </data>
+  <data name="TrackerApply" xml:space="preserve">
+    <value>Aplicar</value>
+  </data>
+  <data name="TrackerSecGeneral" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="TrackerSecMissables" xml:space="preserve">
+    <value>Perdibles</value>
+  </data>
+  <data name="TrackerSecWeak" xml:space="preserve">
+    <value>Debilidades</value>
+  </data>
+  <data name="TrackerSecItems" xml:space="preserve">
+    <value>Objetos</value>
+  </data>
+  <data name="TrackerSecNpcs" xml:space="preserve">
+    <value>Interacciones</value>
+  </data>
+  <data name="TrackerSecQuests" xml:space="preserve">
+    <value>Misiones</value>
+  </data>
+  <data name="TrackerSecMissablesHeader" xml:space="preserve">
+    <value>⚠ Perdibles que aún te faltan</value>
+  </data>
+  <data name="TrackerNpcsHeader" xml:space="preserve">
+    <value>Interacciones pendientes</value>
+  </data>
+  <data name="TrackerNothingLeft" xml:space="preserve">
+    <value>Nada pendiente aquí ✔</value>
+  </data>
+  <data name="DetailTip" xml:space="preserve">
+    <value>Abrir la información adicional en su propia ventana</value>
+  </data>
+  <data name="ActionPurchase" xml:space="preserve">
+    <value>Comprar / Robar:</value>
+  </data>
+  <data name="ActionInquire" xml:space="preserve">
+    <value>Escrutar / Preguntar:</value>
+  </data>
+  <data name="ActionInquireHidden" xml:space="preserve">
+    <value>Escrutar / Preguntar (objeto oculto):</value>
+  </data>
+  <data name="ActionChallenge" xml:space="preserve">
+    <value>Desafiar / Provocar (botín):</value>
+  </data>
+  <data name="TrackerBrowsingTip" xml:space="preserve">
+    <value>Zona elegida en la ventana principal (no es en la que estás). Vuelve a tu zona al cambiar de zona en el juego o con &quot;Ir a la zona actual&quot;.</value>
+  </data>
+  <data name="TrackerShortcutTip" xml:space="preserve">
+    <value>Haz clic y pulsa la combinación de teclas (Retroceso la borra)</value>
+  </data>
+  <data name="TrackerShowDone" xml:space="preserve">
+    <value>Mostrar lo que ya tengo</value>
+  </data>
+  <data name="TrackerShowDoneTip" xml:space="preserve">
+    <value>Sin marcar, no salen los cofres, objetos, perdibles, misiones y debilidades que ya tienes: solo lo que falta. Los totales no cambian.</value>
+  </data>
+  <data name="TrackerShortcutsGlobal" xml:space="preserve">
+    <value>Los atajos funcionan mientras juegas (con el juego delante)</value>
+  </data>
+  <data name="TrackerShortcutsGlobalTip" xml:space="preserve">
+    <value>Una tecla sin Ctrl/Alt (p. ej. &quot;1&quot;) deja de llegar al juego y a otros programas mientras el modo compacto está abierto.</value>
+  </data>
+  <data name="TrackerShortcutsRefused" xml:space="preserve">
+    <value>Atajos ya usados por otro programa: {0}</value>
+  </data>
+  <data name="ActionInfoOnly" xml:space="preserve">
+    <value>información (conocimiento)</value>
+  </data>
+  <data name="TrackerOrderTip" xml:space="preserve">
+    <value>El número es la posición de la sección (y de su pestaña); muévela con las flechas.</value>
+  </data>
+  <data name="TrackerColKeyboard" xml:space="preserve">
+    <value>Teclado</value>
+  </data>
+  <data name="TrackerColPad" xml:space="preserve">
+    <value>Mando</value>
+  </data>
+  <data name="TrackerPadHeader" xml:space="preserve">
+    <value>Mando (Xbox / PlayStation)</value>
+  </data>
+  <data name="TrackerPadUse" xml:space="preserve">
+    <value>Usar el mando</value>
+  </data>
+  <data name="TrackerPadTip" xml:space="preserve">
+    <value>Haz clic en una casilla y pulsa los botones a la vez (Retroceso la borra). El juego también recibe los botones, así que combínalos con uno que el juego no use en ese momento.</value>
+  </data>
+  <data name="TrackerPadNone" xml:space="preserve">
+    <value>No se detecta ningún mando</value>
+  </data>
+  <data name="TrackerPadFound" xml:space="preserve">
+    <value>Mando detectado: {0}</value>
+  </data>
+  <data name="TrackerPadNextTab" xml:space="preserve">
+    <value>Pestaña / ventana siguiente</value>
+  </data>
+  <data name="TrackerPadPrevTab" xml:space="preserve">
+    <value>Pestaña / ventana anterior</value>
+  </data>
+  <data name="TrackerPadSelectNext" xml:space="preserve">
+    <value>Seleccionar 👁 siguiente</value>
+  </data>
+  <data name="TrackerPadSelectPrev" xml:space="preserve">
+    <value>Seleccionar 👁 anterior</value>
+  </data>
+  <data name="TrackerPadOpen" xml:space="preserve">
+    <value>Abrir el 👁 seleccionado</value>
+  </data>
+  <data name="TrackerPadShowMap" xml:space="preserve">
+    <value>Abrir / cerrar el mapa de la zona</value>
+  </data>
+  <data name="TrackerPadCloseDetails" xml:space="preserve">
+    <value>Cerrar las ventanas 👁</value>
+  </data>
+  <data name="TrackerPadPress" xml:space="preserve">
+    <value>pulsa…</value>
+  </data>
+  <data name="TabItemChestMap" xml:space="preserve">
+    <value>🗺Mapa de cofres</value>
+  </data>
+  <data name="ChestMapReload" xml:space="preserve">
+    <value>Recargar</value>
+  </data>
+  <data name="ChestMapZoom" xml:space="preserve">
+    <value>Zoom (Ctrl+rueda):</value>
+  </data>
+  <data name="ChestMapNone" xml:space="preserve">
+    <value>No se pudo dibujar el mapa de esta zona.</value>
+  </data>
+  <data name="ChestMapColItem" xml:space="preserve">
+    <value>Objeto</value>
+  </data>
+  <data name="ChestMapColStatus" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="ChestMapColKind" xml:space="preserve">
+    <value>Cofre</value>
+  </data>
+  <data name="ChestNormal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="ChestLockedTherion" xml:space="preserve">
+    <value>Cerrado (Therion)</value>
+  </data>
+  <data name="ChestLockedTip" xml:space="preserve">
+    <value>Cofre morado: está cerrado y solo Therion (Ladrón) puede abrirlo, así que tiene que estar en el grupo.</value>
+  </data>
+  <data name="ChestLockedCount" xml:space="preserve">
+    <value>{0} cerrados (Therion)</value>
+  </data>
+  <data name="ChestMapFromSheet" xml:space="preserve">
+    <value>Sin mapa de esta zona: lista de la hoja comunitaria (sin numeración).</value>
+  </data>
+  <data name="ChestMapShowMap" xml:space="preserve">
+    <value>Ver el mapa de la zona en una ventana pequeña</value>
+  </data>
+  <data name="TrackerSecChests" xml:space="preserve">
+    <value>Cofres</value>
+  </data>
+  <data name="TrackerChestsHeader" xml:space="preserve">
+    <value>Cofres aquí</value>
+  </data>
+  <data name="GamePlanLoading" xml:space="preserve">
+    <value>Dibujando el plano a partir de los archivos del juego…</value>
+  </data>
+  <data name="GamePlanStatus" xml:space="preserve">
+    <value>Plano de los caminos sacado de los archivos de tu juego, con la posición exacta de cada cofre (numerados), objeto oculto (rombo amarillo), punto de guardado (cristal azul) y jefe (☠).</value>
+  </data>
+  <data name="GamePlanNoGame" xml:space="preserve">
+    <value>No se encontró el juego, así que no se puede dibujar el plano a partir de sus archivos. Abre el juego y pulsa «Recargar».</value>
+  </data>
+  <data name="GamePlanError" xml:space="preserve">
+    <value>No se pudo dibujar el plano a partir de los archivos del juego: {0}</value>
+  </data>
+  <data name="GamePlanNearest" xml:space="preserve">
+    <value>Cofre más cercano: n.º {0} {1} · {2} m</value>
+  </data>
+  <data name="GamePlanNoPosition" xml:space="preserve">
+    <value>Tu posición se muestra con el juego abierto.</value>
+  </data>
+  <data name="ChestMarked" xml:space="preserve">
+    <value>abierto (marcado)</value>
+  </data>
+  <data name="MapMark" xml:space="preserve">
+    <value>Marcar como abierto</value>
+  </data>
+  <data name="MapUnmark" xml:space="preserve">
+    <value>Desmarcar</value>
+  </data>
+  <data name="MapFit" xml:space="preserve">
+    <value>Ajustar</value>
+  </data>
+  <data name="MapFitTip" xml:space="preserve">
+    <value>Ver el mapa entero</value>
+  </data>
+  <data name="MapFollow" xml:space="preserve">
+    <value>Seguirme</value>
+  </data>
+  <data name="MapFollowTip" xml:space="preserve">
+    <value>Mantener el mapa centrado en tu posición (con el juego abierto)</value>
+  </data>
+  <data name="MapChests" xml:space="preserve">
+    <value>Cofres</value>
+  </data>
+  <data name="MapHidden" xml:space="preserve">
+    <value>Ocultos</value>
+  </data>
+  <data name="MapHideDone" xml:space="preserve">
+    <value>Ocultar hechos</value>
+  </data>
+  <data name="MapHelp" xml:space="preserve">
+    <value>Arrastra para mover · rueda para zoom · clic en un marcador para ver detalles · clic derecho lo marca como abierto</value>
+  </data>
+  <data name="MapHiddenItem" xml:space="preserve">
+    <value>Objeto oculto</value>
+  </data>
+  <data name="MapPlan" xml:space="preserve">
+    <value>Plano {0}</value>
+  </data>
+  <data name="MapChestNumber" xml:space="preserve">
+    <value>Cofre n.º {0}</value>
+  </data>
+  <data name="MapYouAreHere" xml:space="preserve">
+    <value>Estás aquí</value>
+  </data>
+  <data name="MapMarkedTip" xml:space="preserve">
+    <value>La partida no guarda qué cofres abriste: márcalos tú y se recuerdan.</value>
+  </data>
+  <data name="MapSavePoint" xml:space="preserve">
+    <value>Punto de guardado</value>
+  </data>
+  <data name="MapBoss" xml:space="preserve">
+    <value>Jefe</value>
+  </data>
+  <data name="MapLandmarks" xml:space="preserve">
+    <value>Guardado y jefes</value>
+  </data>
+  <data name="ChestOpened" xml:space="preserve">
+    <value>✔ abierto</value>
+  </data>
+  <data name="ChestNotOpened" xml:space="preserve">
+    <value>✖ sin abrir</value>
+  </data>
+  <data name="HiddenFound" xml:space="preserve">
+    <value>✔ encontrado</value>
+  </data>
+  <data name="HiddenNotFound" xml:space="preserve">
+    <value>✖ sin encontrar</value>
+  </data>
+  <data name="TabItemMissables" xml:space="preserve">
+    <value>⚠Perdibles</value>
+  </data>
+  <data name="MissablesShowDone" xml:space="preserve">
+    <value>Mostrar también los ya conseguidos</value>
+  </data>
+  <data name="MissablesSummary" xml:space="preserve">
+    <value>Perdibles que te quedan: {0} de {1}</value>
+  </data>
+  <data name="MissablesNone" xml:space="preserve">
+    <value>✔ No te queda ningún perdible.</value>
+  </data>
+  <data name="MissablesColZone" xml:space="preserve">
+    <value>Zona</value>
+  </data>
+  <data name="MissablesColKind" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="MissablesColWhat" xml:space="preserve">
+    <value>Qué</value>
+  </data>
+  <data name="MissablesColNote" xml:space="preserve">
+    <value>Cuándo / cómo</value>
+  </data>
+  <data name="MissablesShowLost" xml:space="preserve">
+    <value>Mostrar los que ya perdí</value>
+  </data>
+  <data name="MissablesLostCount" xml:space="preserve">
+    <value>✖ Ya perdidos: {0}</value>
+  </data>
+  <data name="MissablesStateDone" xml:space="preserve">
+    <value>Conseguido</value>
+  </data>
+  <data name="MissablesStateLost" xml:space="preserve">
+    <value>Perdido: su momento en la historia ya pasó</value>
+  </data>
+  <data name="MissablesStatePending" xml:space="preserve">
+    <value>Pendiente: aún se puede conseguir</value>
+  </data>
+  <data name="MissablesKindChest" xml:space="preserve">
+    <value>Cofre</value>
+  </data>
+  <data name="MissablesKindHidden" xml:space="preserve">
+    <value>Objeto oculto</value>
+  </data>
+  <data name="MissablesKindItem" xml:space="preserve">
+    <value>Objeto</value>
+  </data>
+  <data name="MissablesTip" xml:space="preserve">
+    <value>Todo lo que se puede perder para siempre y aún no tienes: cofres y objetos ocultos perdibles, objetos de PNJ que desaparecen, enemigos perdibles con debilidades por descubrir y robos a jefes. Primero sale la zona donde estás. Con «Mostrar los que ya perdí» aparecen en gris (✖) los que ya no se pueden conseguir porque su capítulo o misión ya terminó, según tu partida guardada. Doble clic en una fila abre su zona en la pestaña 📍.</value>
+  </data>
+  <data name="ChapterOf" xml:space="preserve">
+    <value>Capítulo {1} de {0}</value>
+  </data>
+  <data name="NamesFromGame" xml:space="preserve">
+    <value>Nombres: de los archivos de tu juego</value>
+  </data>
+  <data name="NamesBuiltIn" xml:space="preserve">
+    <value>Nombres: incluidos en el programa (juego no encontrado)</value>
+  </data>
+  <data name="NamesNoGame" xml:space="preserve">
+    <value>Nombres en inglés: no se encontró el juego (ábrelo y reinicia este programa)</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="ColCount" xml:space="preserve">
+    <value>Cantidad</value>
+  </data>
+  <data name="ColValue" xml:space="preserve">
+    <value>Valor</value>
+  </data>
+  <data name="StatExp" xml:space="preserve">
+    <value>EXP</value>
+  </data>
+  <data name="StatFirstJob" xml:space="preserve">
+    <value>Trabajo principal</value>
+  </data>
+  <data name="StatSecondJob" xml:space="preserve">
+    <value>Trabajo secundario</value>
+  </data>
+  <data name="StatJobPoint" xml:space="preserve">
+    <value>PT</value>
+  </data>
+  <data name="TameUsed" xml:space="preserve">
+    <value>Usado</value>
+  </data>
+  <data name="ItemItem" xml:space="preserve">
+    <value>Objeto</value>
+  </data>
+  <data name="ReportIssues" xml:space="preserve">
+    <value>Informar de un problema</value>
+  </data>
+  <data name="AboutTitle" xml:space="preserve">
+    <value>Acerca de</value>
+  </data>
+  <data name="MessageBackup" xml:space="preserve">
+    <value>Copia de seguridad:</value>
+  </data>
+  <data name="MessageNoBackup" xml:space="preserve">
+    <value>No hay copia de seguridad</value>
+  </data>
+  <data name="SolutionPurchase" xml:space="preserve">
+    <value>Comprar / Robar</value>
+  </data>
+  <data name="SolutionInquire" xml:space="preserve">
+    <value>Escrutar / Preguntar</value>
+  </data>
+  <data name="SolutionGuide" xml:space="preserve">
+    <value>Guiar / Seducir</value>
+  </data>
+  <data name="SolutionChallenge" xml:space="preserve">
+    <value>Desafiar / Provocar</value>
+  </data>
+  <data name="SolutionEffectMoves" xml:space="preserve">
+    <value>{0} se va a {1}</value>
+  </data>
+  <data name="SolutionEffectGone" xml:space="preserve">
+    <value>{0} desaparece</value>
+  </data>
+  <data name="SolutionEffectGuide" xml:space="preserve">
+    <value>se puede Guiar / Seducir a {0}</value>
+  </data>
+  <data name="SolutionEffectsTitle" xml:space="preserve">
+    <value>Según la solución:</value>
+  </data>
+  <data name="TrackerPadMapZoom" xml:space="preserve">
+    <value>Minimapa: mapa entero / vista cercana que te sigue</value>
+  </data>
+  <data name="EnemyOddsGone" xml:space="preserve">
+    <value>Ya no sale en ningún combate aleatorio: su fase de la historia ya pasó.</value>
+  </data>
+  <data name="EnemyOddsHere" xml:space="preserve">
+    <value>Sale en el {0} de los combates de aquí.</value>
+  </data>
+  <data name="EnemyOddsLater" xml:space="preserve">
+    <value>Más adelante en la historia, aquí: {0}.</value>
+  </data>
+  <data name="EnemyOddsElsewhere" xml:space="preserve">
+    <value>Ahora sale en: {0}</value>
+  </data>
+  <data name="ZoneColOdds" xml:space="preserve">
+    <value>Aparición</value>
+  </data>
+  <data name="HudHeader" xml:space="preserve">
+    <value>Interfaz sobre el juego</value>
+  </data>
+  <data name="HudAdjust" xml:space="preserve">
+    <value>🗺 Ajustar toda la interfaz…</value>
+  </data>
+  <data name="HudTip" xml:space="preserve">
+    <value>Muestra a la vez todas las ventanas del modo compacto (seguimiento, mapa, misiones y ubicación de los PNJ) para moverlas y cambiarles el tamaño. Siempre se abrirán ahí y solo se podrán cambiar desde aquí.</value>
+  </data>
+  <data name="HudTitle" xml:space="preserve">
+    <value>Ajustar la interfaz</value>
+  </data>
+  <data name="HudHelp" xml:space="preserve">
+    <value>Arrastra cada ventana para moverla, y sus bordes o esquinas para cambiarle el tamaño. Las ventanas emergentes crecen solo lo que necesita su texto, hasta el tamaño que les des aquí.</value>
+  </data>
+  <data name="HudSave" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+  <data name="HudReset" xml:space="preserve">
+    <value>Disposición base</value>
+  </data>
+  <data name="HudResetTip" xml:space="preserve">
+    <value>Devuelve todas las ventanas a su sitio original (no se conserva hasta que guardes)</value>
+  </data>
+  <data name="HudMap" xml:space="preserve">
+    <value>Mapa</value>
+  </data>
+  <data name="HudDetail" xml:space="preserve">
+    <value>Misión / información</value>
+  </data>
+  <data name="HudNpc" xml:space="preserve">
+    <value>Ubicación del PNJ</value>
+  </data>
+  <data name="QuestNpcMovedStep" xml:space="preserve">
+    <value>Se mueve aquí durante la misión.</value>
+  </data>
+  <data name="QuestNpcMovedDone" xml:space="preserve">
+    <value>Está aquí después de completar la misión.</value>
+  </data>
+  <data name="QuestNpcMovedSolution" xml:space="preserve">
+    <value>Está aquí si completas la misión con {0}.</value>
+  </data>
+  <data name="QuestNpcRenamed" xml:space="preserve">
+    <value>Ahora se llama {0}.</value>
+  </data>
+  <data name="QuestNpcTip" xml:space="preserve">
+    <value>Ver dónde está este PNJ</value>
+  </data>
+  <data name="StatLevel" xml:space="preserve">
+    <value>Nv.</value>
+  </data>
+  <data name="StatRawHP" xml:space="preserve">
+    <value>PV máx. (base)</value>
+  </data>
+  <data name="StatRawSP" xml:space="preserve">
+    <value>PH máx. (base)</value>
+  </data>
+  <data name="StatPhysAtk" xml:space="preserve">
+    <value>Atq. fís. +</value>
+  </data>
+  <data name="StatPhysDef" xml:space="preserve">
+    <value>Def. fís. +</value>
+  </data>
+  <data name="StatElemAtk" xml:space="preserve">
+    <value>Atq. elem. +</value>
+  </data>
+  <data name="StatElemDef" xml:space="preserve">
+    <value>Def. elem. +</value>
+  </data>
+  <data name="StatAccuracy" xml:space="preserve">
+    <value>Precisión +</value>
+  </data>
+  <data name="StatEvasion" xml:space="preserve">
+    <value>Evasión +</value>
+  </data>
+  <data name="StatCritical" xml:space="preserve">
+    <value>Crítico +</value>
+  </data>
+  <data name="StatSpeed" xml:space="preserve">
+    <value>Velocidad +</value>
+  </data>
+  <data name="ProgressTitle" xml:space="preserve">
+    <value>Progreso</value>
+  </data>
+  <data name="AboutCreator" xml:space="preserve">
+    <value>Creador original:</value>
+  </data>
+  <data name="AboutModifiedBy" xml:space="preserve">
+    <value>Modificado por:</value>
+  </data>
+  <data name="AboutImprovedBy" xml:space="preserve">
+    <value>Mejoras de la versión actual:</value>
+  </data>
+  <data name="AboutDataSource" xml:space="preserve">
+    <value>Fuente de datos {0}:</value>
+  </data>
+  <data name="CantSteal" xml:space="preserve">
+    <value>no se puede robar</value>
+  </data>
+  <data name="HiddenRoom" xml:space="preserve">
+    <value>sala oculta</value>
+  </data>
+  <data name="EverywherePlace" xml:space="preserve">
+    <value>En todas partes</value>
+  </data>
+  <data name="UnknownPlaceName" xml:space="preserve">
+    <value>(lugar sin nombre)</value>
+  </data>
+  <data name="QuestTalkTo" xml:space="preserve">
+    <value>{0} (habla con {1} para empezar la misión)</value>
+  </data>
+  <data name="QuestGiverOtherRegion" xml:space="preserve">
+    <value>el cliente está en la región «{0}», aunque el juego incluye la misión en «{1}»</value>
+  </data>
+  <data name="ChapterQuest" xml:space="preserve">
+    <value>Misión: {0}</value>
+  </data>
+  <data name="ChapterShrine" xml:space="preserve">
+    <value>Jefe del santuario: {0}</value>
+  </data>
+  <data name="ChapterDanger" xml:space="preserve">
+    <value>{0}, solo con nivel de peligro {1} o más</value>
+  </data>
+  <data name="TipMissableHere" xml:space="preserve">
+    <value>Aquí hay un objeto oculto que se puede perder</value>
+  </data>
+  <data name="TipLastMissable" xml:space="preserve">
+    <value>El último se puede perder</value>
+  </data>
+  <data name="TipLastMissableMaybe" xml:space="preserve">
+    <value>El último quizá se pueda perder (?)</value>
+  </data>
+  <data name="TipSecondLastMissable" xml:space="preserve">
+    <value>El penúltimo se puede perder</value>
+  </data>
+  <data name="MapPlanChest" xml:space="preserve">
+    <value>n.º {0}</value>
+  </data>
+  <data name="StatMaxHP" xml:space="preserve">
+    <value>PV máx. +</value>
+  </data>
+  <data name="StatMaxSP" xml:space="preserve">
+    <value>PH máx. +</value>
+  </data>
+  <data name="ItemWhereHeader" xml:space="preserve">
+    <value>Ubicación</value>
+  </data>
+  <data name="ItemWhereButton" xml:space="preserve">
+    <value>¿Dónde?</value>
+  </data>
+  <data name="ItemWhereTip" xml:space="preserve">
+    <value>Ver dónde se consigue este objeto</value>
+  </data>
+  <data name="ItemWhereNone" xml:space="preserve">
+    <value>No sale en cofres, tiendas, PNJ ni enemigos: se recibe durante la historia o en una misión secundaria.</value>
+  </data>
+  <data name="ItemWhereStart" xml:space="preserve">
+    <value>Equipo inicial de {0}</value>
+  </data>
+  <data name="ItemNotNeeded" xml:space="preserve">
+    <value>no cuenta para el logro</value>
+  </data>
+  <data name="ItemNotNeededTip" xml:space="preserve">
+    <value>— no cuenta para el logro: basta con uno de los tres (325, 326 y 327)</value>
+  </data>
+  <data name="ItemWhereDrop" xml:space="preserve">
+    <value>cae el {0} % de las veces</value>
+  </data>
+</root>

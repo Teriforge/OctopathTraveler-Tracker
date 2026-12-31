@@ -1,0 +1,1243 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BasicAchievementProgress" xml:space="preserve">
+    <value>🏆成就進度:</value>
+  </data>
+  <data name="BasicBattleCount" xml:space="preserve">
+    <value>戰斗次數</value>
+  </data>
+  <data name="BasicEscapeCount" xml:space="preserve">
+    <value>逃跑次數</value>
+  </data>
+  <data name="BasicHero" xml:space="preserve">
+    <value>主角</value>
+  </data>
+  <data name="BasicHiddenPointCount" xml:space="preserve">
+    <value>滴水不漏的旅行者</value>
+  </data>
+  <data name="BasicItemFlag" xml:space="preserve">
+    <value>收藏家</value>
+  </data>
+  <data name="BasicMoney" xml:space="preserve">
+    <value>金錢</value>
+  </data>
+  <data name="BasicPlayTime" xml:space="preserve">
+    <value>遊戲時間</value>
+  </data>
+  <data name="BasicSaveDate" xml:space="preserve">
+    <value>儲存日期</value>
+  </data>
+  <data name="BasicTreasureCount" xml:space="preserve">
+    <value>寶物獵人</value>
+  </data>
+  <data name="ButtonExport" xml:space="preserve">
+    <value>匯出</value>
+  </data>
+  <data name="ItemAccessory" xml:space="preserve">
+    <value>飾品</value>
+  </data>
+  <data name="ItemAccessory1" xml:space="preserve">
+    <value>飾品1</value>
+  </data>
+  <data name="ItemAccessory2" xml:space="preserve">
+    <value>飾品2</value>
+  </data>
+  <data name="ItemAxe" xml:space="preserve">
+    <value>斧</value>
+  </data>
+  <data name="ItemBody" xml:space="preserve">
+    <value>身體</value>
+  </data>
+  <data name="ItemBow" xml:space="preserve">
+    <value>弓</value>
+  </data>
+  <data name="ItemChoiceCancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="ItemDagger" xml:space="preserve">
+    <value>短劍</value>
+  </data>
+  <data name="ItemDark" xml:space="preserve">
+    <value>暗</value>
+  </data>
+  <data name="ItemFire" xml:space="preserve">
+    <value>火</value>
+  </data>
+  <data name="ItemHead" xml:space="preserve">
+    <value>頭</value>
+  </data>
+  <data name="ItemIce" xml:space="preserve">
+    <value>冰</value>
+  </data>
+  <data name="ItemKnowledge" xml:space="preserve">
+    <value>情報</value>
+  </data>
+  <data name="ItemLance" xml:space="preserve">
+    <value>槍</value>
+  </data>
+  <data name="ItemLight" xml:space="preserve">
+    <value>光</value>
+  </data>
+  <data name="ItemMaterial" xml:space="preserve">
+    <value>調和素材</value>
+  </data>
+  <data name="ItemRod" xml:space="preserve">
+    <value>杖</value>
+  </data>
+  <data name="ItemShield" xml:space="preserve">
+    <value>盾</value>
+  </data>
+  <data name="ItemSword" xml:space="preserve">
+    <value>劍</value>
+  </data>
+  <data name="ItemThunder" xml:space="preserve">
+    <value>雷</value>
+  </data>
+  <data name="ItemValuable" xml:space="preserve">
+    <value>貴重物品</value>
+  </data>
+  <data name="ItemWind" xml:space="preserve">
+    <value>風</value>
+  </data>
+  <data name="MainWindowTitle" xml:space="preserve">
+    <value>OCTOPATH TRAVELER Tracker</value>
+  </data>
+  <data name="MeaageSaveFail" xml:space="preserve">
+    <value>儲存失敗</value>
+  </data>
+  <data name="MenuAbout" xml:space="preserve">
+    <value>關于(_A)</value>
+  </data>
+  <data name="MenuExit" xml:space="preserve">
+    <value>退出(_E)</value>
+  </data>
+  <data name="MenuExportInfoExcel" xml:space="preserve">
+    <value>匯出嵌入的資料Excel...</value>
+  </data>
+  <data name="MenuFile" xml:space="preserve">
+    <value>檔案(_F)</value>
+  </data>
+  <data name="MenuFileOpen" xml:space="preserve">
+    <value>打開(_O)</value>
+  </data>
+  <data name="MessageLoadSuccess" xml:space="preserve">
+    <value>載入成功</value>
+  </data>
+  <data name="MessageSaveSuccess" xml:space="preserve">
+    <value>儲存成功</value>
+  </data>
+  <data name="TabItemBasic" xml:space="preserve">
+    <value>基本資料</value>
+  </data>
+  <data name="TabItemCharacter" xml:space="preserve">
+    <value>角色</value>
+  </data>
+  <data name="TabItemItemInventory" xml:space="preserve">
+    <value>🏆道具收集</value>
+  </data>
+  <data name="TabItemParty" xml:space="preserve">
+    <value>隊伍</value>
+  </data>
+  <data name="TabItemPlaces" xml:space="preserve">
+    <value>🏆地點</value>
+  </data>
+  <data name="TabItemPlacesWarning" xml:space="preserve">
+    <value>該頁面中的地點可能遺漏部分名稱, 而且有些地點ID找不到對應名稱, 可能是遊戲開發時的棄用地點未移除</value>
+  </data>
+  <data name="TabItemTameMonster" xml:space="preserve">
+    <value>捕獲的魔物</value>
+  </data>
+  <data name="TabItemTreasure" xml:space="preserve">
+    <value>🏆寶箱&amp;隱藏道具</value>
+  </data>
+  <data name="TabItemWeak" xml:space="preserve">
+    <value>🏆怪物弱點</value>
+  </data>
+  <data name="TreasureStatesChest" xml:space="preserve">
+    <value>寶箱</value>
+  </data>
+  <data name="TreasureStatesHiddenItem" xml:space="preserve">
+    <value>隱藏道具</value>
+  </data>
+  <data name="TreasureStatesSummation" xml:space="preserve">
+    <value>總和</value>
+  </data>
+  <data name="BasicAchievementTip" xml:space="preserve">
+    <value>存檔中的資料, 僅供查看（不可修改）
+（NS遊戲沒有成就系統, 所以存檔內可能不包含成就統計相關資料）</value>
+  </data>
+  <data name="ExceptionCaption" xml:space="preserve">
+    <value>程式例外</value>
+  </data>
+  <data name="ExceptionHeader" xml:space="preserve">
+    <value>程式運行時發生例外, 請點擊&quot;確定&quot;按鈕報告該例外</value>
+  </data>
+  <data name="MenuLanguage" xml:space="preserve">
+    <value>語言(_L)</value>
+  </data>
+  <data name="TabItemItemInventoryTip" xml:space="preserve">
+    <value>收藏家成就
+情報: 不需要獲取該類道具
+貴重物品: 325/326/327應該只需要獲取任意一個, 311/312可能只需要獲取其中一個</value>
+  </data>
+  <data name="ChapterOf" xml:space="preserve">
+    <value>{0} 第{1}章</value>
+  </data>
+  <data name="NamesFromGame" xml:space="preserve">
+    <value>名稱：來自遊戲檔案</value>
+  </data>
+  <data name="NamesBuiltIn" xml:space="preserve">
+    <value>名稱：內置資料（未找到遊戲）</value>
+  </data>
+  <data name="NamesNoGame" xml:space="preserve">
+    <value>名稱為英文：未找到遊戲（請啟動遊戲並重新開啟本程式）</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>名稱</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>類型</value>
+  </data>
+  <data name="ColCount" xml:space="preserve">
+    <value>數量</value>
+  </data>
+  <data name="ColValue" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="StatExp" xml:space="preserve">
+    <value>EXP</value>
+  </data>
+  <data name="StatFirstJob" xml:space="preserve">
+    <value>固有職業</value>
+  </data>
+  <data name="StatSecondJob" xml:space="preserve">
+    <value>戰斗職業</value>
+  </data>
+  <data name="StatJobPoint" xml:space="preserve">
+    <value>JP</value>
+  </data>
+  <data name="TameUsed" xml:space="preserve">
+    <value>已使用</value>
+  </data>
+  <data name="ItemItem" xml:space="preserve">
+    <value>道具</value>
+  </data>
+  <data name="ReportIssues" xml:space="preserve">
+    <value>報告問題</value>
+  </data>
+  <data name="AboutTitle" xml:space="preserve">
+    <value>關于</value>
+  </data>
+  <data name="MessageBackup" xml:space="preserve">
+    <value>備份：</value>
+  </data>
+  <data name="MessageNoBackup" xml:space="preserve">
+    <value>沒有備份</value>
+  </data>
+  <data name="TabItemZone" xml:space="preserve">
+    <value>📍區域</value>
+  </data>
+  <data name="ZoneCurrent" xml:space="preserve">
+    <value>目前區域：</value>
+  </data>
+  <data name="ZoneUnknown" xml:space="preserve">
+    <value>（未知 - 請打開存檔）</value>
+  </data>
+  <data name="ZoneGoToCurrent" xml:space="preserve">
+    <value>轉到目前區域</value>
+  </data>
+  <data name="ZoneGameRunning" xml:space="preserve">
+    <value>🟢 遊戲運行中</value>
+  </data>
+  <data name="ZoneGameNotRunning" xml:space="preserve">
+    <value>⚪ 遊戲未運行</value>
+  </data>
+  <data name="ZoneOpenLatestSave" xml:space="preserve">
+    <value>打開最新存檔</value>
+  </data>
+  <data name="ZoneLiveUpdated" xml:space="preserve">
+    <value>{0:T} 從 {1} 更新</value>
+  </data>
+  <data name="ZoneLiveWatching" xml:space="preserve">
+    <value>正在監視 {0}</value>
+  </data>
+  <data name="ZoneLiveNoSave" xml:space="preserve">
+    <value>未找到Steam存檔資料夾（Documents\My Games\Octopath_Traveler）。請先手動打開存檔。</value>
+  </data>
+  <data name="ZonePendingOnly" xml:space="preserve">
+    <value>僅顯示有未完成內容的區域</value>
+  </data>
+  <data name="ZoneSearch" xml:space="preserve">
+    <value>搜索：</value>
+  </data>
+  <data name="ZoneChests" xml:space="preserve">
+    <value>寶箱：</value>
+  </data>
+  <data name="ZoneHidden" xml:space="preserve">
+    <value>隱藏道具：</value>
+  </data>
+  <data name="ZoneEnemiesStrategist" xml:space="preserve">
+    <value>敵人弱點（戰略家）：</value>
+  </data>
+  <data name="ZoneMissablesHeader" xml:space="preserve">
+    <value>⚠ 可錯過要素與重要NPC</value>
+  </data>
+  <data name="ZoneEnemiesHeader" xml:space="preserve">
+    <value>本區域的敵人</value>
+  </data>
+  <data name="ZoneChestContentsHeader" xml:space="preserve">
+    <value>寶箱內容（整個區域）</value>
+  </data>
+  <data name="ZoneHiddenContentsHeader" xml:space="preserve">
+    <value>隱藏道具（整個區域）</value>
+  </data>
+  <data name="ZoneContentsTip" xml:space="preserve">
+    <value>存檔只記錄每個區域獲得的寶箱 / 隱藏道具數量，不記錄具體是哪些，因此列表顯示該區域的全部內容。紅色 = 可錯過或限量。資料：社群表格“Octopath Traveler Resource”。</value>
+  </data>
+  <data name="ZoneMissingCount" xml:space="preserve">
+    <value>（缺少 {0}）</value>
+  </data>
+  <data name="ZonePendingCount" xml:space="preserve">
+    <value>未完成 {0}</value>
+  </data>
+  <data name="ZoneDataFromParent" xml:space="preserve">
+    <value>本區域的道具列表包含在“{0}”中。</value>
+  </data>
+  <data name="ZoneKindNpc" xml:space="preserve">
+    <value>NPC：</value>
+  </data>
+  <data name="ZoneKindNpcMissable" xml:space="preserve">
+    <value>NPC ⚠：</value>
+  </data>
+  <data name="ZoneKindEnemy" xml:space="preserve">
+    <value>敵人 ⚠：</value>
+  </data>
+  <data name="ZoneKindSteal" xml:space="preserve">
+    <value>偷取 ⚠：</value>
+  </data>
+  <data name="ZoneEnemyBoss" xml:space="preserve">
+    <value>頭目</value>
+  </data>
+  <data name="ZoneEnemyMiniBoss" xml:space="preserve">
+    <value>小頭目</value>
+  </data>
+  <data name="ZoneEnemyNormal" xml:space="preserve">
+    <value>普通</value>
+  </data>
+  <data name="ZoneEnemyNotRequired" xml:space="preserve">
+    <value>（非必需）</value>
+  </data>
+  <data name="ZoneColName" xml:space="preserve">
+    <value>名稱</value>
+  </data>
+  <data name="ZoneColKind" xml:space="preserve">
+    <value>類型</value>
+  </data>
+  <data name="ZoneColLevels" xml:space="preserve">
+    <value>區域等級</value>
+  </data>
+  <data name="ZoneColWeakness" xml:space="preserve">
+    <value>弱點</value>
+  </data>
+  <data name="ZoneColSteal" xml:space="preserve">
+    <value>偷取 / 掉落</value>
+  </data>
+  <data name="MissableEnemyNote" xml:space="preserve">
+    <value>可錯過：只在以下區域等級出現：{0}。劇情推進使區域等級提升后就會消失，請在此之前揭示它的全部弱點。</value>
+  </data>
+  <data name="MissableStealNote" xml:space="preserve">
+    <value>可錯過的頭目偷取：在{3}的{2}戰中，從{1}身上偷取“{0}”。只能在這場無法重來的戰斗中偷取：不偷就擊敗的話將永遠錯過。請帶上泰里翁（或戰斗職業為盜賊的角色），在擊敗前偷取，並在戰斗前存檔。</value>
+  </data>
+  <data name="MissableNpcNote" xml:space="preserve">
+    <value>{1}的{0}。{2}</value>
+  </data>
+  <data name="MissableDefaultNote" xml:space="preserve">
+    <value>可錯過（參見攻略）</value>
+  </data>
+  <data name="FilterLabel" xml:space="preserve">
+    <value>篩選：</value>
+  </data>
+  <data name="FilterAll" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="FilterCompleted" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="FilterUncompleted" xml:space="preserve">
+    <value>未完成</value>
+  </data>
+  <data name="FilterMissable" xml:space="preserve">
+    <value>⚠ 可錯過</value>
+  </data>
+  <data name="FilterMissableUncompleted" xml:space="preserve">
+    <value>⚠ 可錯過且未完成</value>
+  </data>
+  <data name="FilterGot" xml:space="preserve">
+    <value>已獲得</value>
+  </data>
+  <data name="FilterNotGot" xml:space="preserve">
+    <value>未獲得</value>
+  </data>
+  <data name="FilterMissableNotGot" xml:space="preserve">
+    <value>⚠ 可錯過且未獲得</value>
+  </data>
+  <data name="FilterWithMissable" xml:space="preserve">
+    <value>⚠ 含可錯過要素</value>
+  </data>
+  <data name="WeakSearchTip" xml:space="preserve">
+    <value>按敵人名稱或區域搜索</value>
+  </data>
+  <data name="ColumnLocation" xml:space="preserve">
+    <value>地點</value>
+  </data>
+  <data name="MissableLegend" xml:space="preserve">
+    <value>紅色行 = 可錯過</value>
+  </data>
+  <data name="SummaryStrategist" xml:space="preserve">
+    <value>戰略家</value>
+  </data>
+  <data name="SummaryTreasure" xml:space="preserve">
+    <value>尋寶獵人</value>
+  </data>
+  <data name="SummaryEagle" xml:space="preserve">
+    <value>鷹眼</value>
+  </data>
+  <data name="SummaryCollector" xml:space="preserve">
+    <value>收藏家</value>
+  </data>
+  <data name="SummaryPlaces" xml:space="preserve">
+    <value>地點</value>
+  </data>
+  <data name="SummaryMissableEnemies" xml:space="preserve">
+    <value>可錯過的敵人</value>
+  </data>
+  <data name="SummaryMissableItems" xml:space="preserve">
+    <value>可錯過的道具</value>
+  </data>
+  <data name="ZoneLiveTracking" xml:space="preserve">
+    <value>即時追蹤（遊戲記憶體或自動存檔）</value>
+  </data>
+  <data name="ZoneLiveTrackingTip" xml:space="preserve">
+    <value>遊戲運行時，程式每2秒讀取一次遊戲記憶體（唯讀），顯示真實的目前狀態。如果找不到遊戲，則使用存檔：切換地圖時遊戲會寫入存檔（SaveData0 = 自動存檔），程式會重新載入資料夾中最近寫入的存檔並跳轉到你所在的區域。
+程式絕不會修改你的存檔。</value>
+  </data>
+  <data name="ZoneMemoryNotFound" xml:space="preserve">
+    <value>記憶體中未找到遊戲資料（標題畫面？）：使用自動存檔檔案。</value>
+  </data>
+  <data name="ZoneMemoryUpdated" xml:space="preserve">
+    <value>🎮 正在讀取遊戲記憶體 · {0:T} 更新</value>
+  </data>
+  <data name="ZoneGameMemory" xml:space="preserve">
+    <value>🎮 遊戲運行中（讀取記憶體）</value>
+  </data>
+  <data name="ZoneSourceMemory" xml:space="preserve">
+    <value>🎮 即時：遊戲記憶體</value>
+  </data>
+  <data name="ZoneSourceAutosave" xml:space="preserve">
+    <value>💾 即時：自動存檔檔案</value>
+  </data>
+  <data name="ZoneSourceFile" xml:space="preserve">
+    <value>📄 存檔檔案（非即時）</value>
+  </data>
+  <data name="ZoneCompactMode" xml:space="preserve">
+    <value>🗗 緊湊模式</value>
+  </data>
+  <data name="ZoneCompactModeTip" xml:space="preserve">
+    <value>始終置頂的小視窗，顯示目前區域還剩下的內容。請以視窗或無邊框模式運行遊戲，以便顯示在遊戲之上。</value>
+  </data>
+  <data name="TrackerTitle" xml:space="preserve">
+    <value>追蹤器 - 目前區域</value>
+  </data>
+  <data name="TrackerTopmost" xml:space="preserve">
+    <value>始終置頂</value>
+  </data>
+  <data name="ZoneObtainablesHeader" xml:space="preserve">
+    <value>本區域可獲得的道具</value>
+  </data>
+  <data name="ZoneObtainables" xml:space="preserve">
+    <value>道具（收藏家）：</value>
+  </data>
+  <data name="ZoneOnlyMissing" xml:space="preserve">
+    <value>僅顯示缺少的</value>
+  </data>
+  <data name="ZoneColItem" xml:space="preserve">
+    <value>道具</value>
+  </data>
+  <data name="ZoneColMethod" xml:space="preserve">
+    <value>獲得方式</value>
+  </data>
+  <data name="ZoneColStatus" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="MethodChest" xml:space="preserve">
+    <value>寶箱</value>
+  </data>
+  <data name="MethodHidden" xml:space="preserve">
+    <value>隱藏道具</value>
+  </data>
+  <data name="MethodShop" xml:space="preserve">
+    <value>商店（{0} 葉）</value>
+  </data>
+  <data name="MethodShopLater" xml:space="preserve">
+    <value>商店，后期商品（{0} 葉）</value>
+  </data>
+  <data name="MethodNpcPurchase" xml:space="preserve">
+    <value>從{0}購買 / 偷取</value>
+  </data>
+  <data name="MethodNpcInquire" xml:space="preserve">
+    <value>隱藏道具：探查 / 打聽{0}</value>
+  </data>
+  <data name="MethodNpcChallenge" xml:space="preserve">
+    <value>與{0}比試 / 唆使（掉落）</value>
+  </data>
+  <data name="MethodEnemySteal" xml:space="preserve">
+    <value>從{0}偷取 / 掉落</value>
+  </data>
+  <data name="MethodQuest" xml:space="preserve">
+    <value>支線故事獎勵：{0}</value>
+  </data>
+  <data name="ItemGot" xml:space="preserve">
+    <value>✔ 已獲得</value>
+  </data>
+  <data name="ItemMissing" xml:space="preserve">
+    <value>✖ 缺少</value>
+  </data>
+  <data name="LeavesUnit" xml:space="preserve">
+    <value>葉</value>
+  </data>
+  <data name="ZoneQuestsHeader" xml:space="preserve">
+    <value>本區域的支線故事</value>
+  </data>
+  <data name="ZoneQuests" xml:space="preserve">
+    <value>支線故事：</value>
+  </data>
+  <data name="ZoneTameHeader" xml:space="preserve">
+    <value>可捕獲的魔物（獵人的捕獲）</value>
+  </data>
+  <data name="ZoneColStars" xml:space="preserve">
+    <value>捕獲</value>
+  </data>
+  <data name="ZoneColSkill" xml:space="preserve">
+    <value>召喚技能</value>
+  </data>
+  <data name="TameCaptured" xml:space="preserve">
+    <value>目前已捕獲</value>
+  </data>
+  <data name="QuestStateNone" xml:space="preserve">
+    <value>未開始</value>
+  </data>
+  <data name="QuestStateActive" xml:space="preserve">
+    <value>進行中</value>
+  </data>
+  <data name="QuestStateDone" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="QuestSolution" xml:space="preserve">
+    <value>解決方法 {0}</value>
+  </data>
+  <data name="TabItemQuestTracker" xml:space="preserve">
+    <value>📜支線故事</value>
+  </data>
+  <data name="QuestColTitle" xml:space="preserve">
+    <value>支線故事</value>
+  </data>
+  <data name="QuestColZone" xml:space="preserve">
+    <value>地點</value>
+  </data>
+  <data name="QuestColNpc" xml:space="preserve">
+    <value>委托人</value>
+  </data>
+  <data name="QuestColReward" xml:space="preserve">
+    <value>獎勵</value>
+  </data>
+  <data name="QuestColRequirements" xml:space="preserve">
+    <value>條件 / 解決方法</value>
+  </data>
+  <data name="QuestNpcLocations" xml:space="preserve">
+    <value>NPC 所在位置</value>
+  </data>
+  <data name="QuestColState" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="FilterNotStarted" xml:space="preserve">
+    <value>未開始</value>
+  </data>
+  <data name="FilterActive" xml:space="preserve">
+    <value>進行中</value>
+  </data>
+  <data name="FilterDone" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="FilterNotDone" xml:space="preserve">
+    <value>未完成</value>
+  </data>
+  <data name="SummaryQuests" xml:space="preserve">
+    <value>支線故事</value>
+  </data>
+  <data name="QuestsTip" xml:space="preserve">
+    <value>支線故事的名稱、存檔中的位置和獎勵來自遊戲檔案；條件和解決方法來自社群表格（英文）。狀態從存檔（或即時從遊戲）讀取。</value>
+  </data>
+  <data name="TrackerMissingItems" xml:space="preserve">
+    <value>這里要獲得的道具</value>
+  </data>
+  <data name="TrackerQuests" xml:space="preserve">
+    <value>這里的支線故事</value>
+  </data>
+  <data name="TrackerTame" xml:space="preserve">
+    <value>這里可捕獲的魔物</value>
+  </data>
+  <data name="ChestLocked" xml:space="preserve">
+    <value>上鎖</value>
+  </data>
+  <data name="TrackerSettingsTitle" xml:space="preserve">
+    <value>緊湊模式設定</value>
+  </data>
+  <data name="TrackerLayoutHeader" xml:space="preserve">
+    <value>布局</value>
+  </data>
+  <data name="TrackerLayoutSingle" xml:space="preserve">
+    <value>一個視窗顯示全部</value>
+  </data>
+  <data name="TrackerLayoutSeparate" xml:space="preserve">
+    <value>每個部分一個視窗</value>
+  </data>
+  <data name="TrackerLayoutTabs" xml:space="preserve">
+    <value>一個帶標簽頁的視窗</value>
+  </data>
+  <data name="TrackerSectionsHeader" xml:space="preserve">
+    <value>要顯示的部分</value>
+  </data>
+  <data name="TrackerApply" xml:space="preserve">
+    <value>應用</value>
+  </data>
+  <data name="TrackerSecGeneral" xml:space="preserve">
+    <value>概況</value>
+  </data>
+  <data name="TrackerSecMissables" xml:space="preserve">
+    <value>可錯過要素</value>
+  </data>
+  <data name="TrackerSecWeak" xml:space="preserve">
+    <value>弱點</value>
+  </data>
+  <data name="TrackerSecItems" xml:space="preserve">
+    <value>道具</value>
+  </data>
+  <data name="TrackerSecQuests" xml:space="preserve">
+    <value>支線故事</value>
+  </data>
+  <data name="TrackerSecMissablesHeader" xml:space="preserve">
+    <value>⚠ 仍需完成的可錯過要素</value>
+  </data>
+  <data name="TrackerNothingLeft" xml:space="preserve">
+    <value>這里沒有剩余內容 ✔</value>
+  </data>
+  <data name="DetailTip" xml:space="preserve">
+    <value>在單獨的視窗中打開額外資訊</value>
+  </data>
+  <data name="ActionPurchase" xml:space="preserve">
+    <value>購買 / 偷取：</value>
+  </data>
+  <data name="ActionInquire" xml:space="preserve">
+    <value>探查 / 打聽：</value>
+  </data>
+  <data name="ActionInquireHidden" xml:space="preserve">
+    <value>探查 / 打聽（隱藏道具）：</value>
+  </data>
+  <data name="ActionChallenge" xml:space="preserve">
+    <value>比試 / 唆使（掉落）：</value>
+  </data>
+  <data name="ActionInfoOnly" xml:space="preserve">
+    <value>資訊（情報）</value>
+  </data>
+  <data name="TrackerSecNpcs" xml:space="preserve">
+    <value>場景指令</value>
+  </data>
+  <data name="TrackerNpcsHeader" xml:space="preserve">
+    <value>未完成的場景指令</value>
+  </data>
+  <data name="TrackerOrderTip" xml:space="preserve">
+    <value>數字是該部分（及其標簽頁）的位置，用箭頭移動。</value>
+  </data>
+  <data name="TrackerBrowsingTip" xml:space="preserve">
+    <value>這是在主視窗中選擇的區域（不是你所在的區域）。在遊戲中切換區域或按下“轉到目前區域”后會回到你所在的區域。</value>
+  </data>
+  <data name="TrackerShortcutTip" xml:space="preserve">
+    <value>點擊后按下組合鍵（Backspace清除）</value>
+  </data>
+  <data name="TrackerShowDone" xml:space="preserve">
+    <value>顯示已獲得的內容</value>
+  </data>
+  <data name="TrackerShowDoneTip" xml:space="preserve">
+    <value>關閉後，已獲得的寶箱、物品、可錯過要素、支線故事和弱點不會列出，只顯示剩餘部分。總數不變。</value>
+  </data>
+  <data name="TrackerShortcutsGlobal" xml:space="preserve">
+    <value>遊戲時（遊戲在前臺）快速鍵也有效</value>
+  </data>
+  <data name="TrackerShortcutsGlobalTip" xml:space="preserve">
+    <value>不帶Ctrl/Alt的按鍵（例如“1”）在緊湊模式打開期間不會再傳給遊戲和其他程式。</value>
+  </data>
+  <data name="TrackerShortcutsRefused" xml:space="preserve">
+    <value>已被其他程式占用的快速鍵：{0}</value>
+  </data>
+  <data name="TrackerColKeyboard" xml:space="preserve">
+    <value>鍵盤</value>
+  </data>
+  <data name="TrackerColPad" xml:space="preserve">
+    <value>控制器</value>
+  </data>
+  <data name="TrackerPadHeader" xml:space="preserve">
+    <value>控制器（Xbox / PlayStation）</value>
+  </data>
+  <data name="TrackerPadUse" xml:space="preserve">
+    <value>使用控制器</value>
+  </data>
+  <data name="TrackerPadTip" xml:space="preserve">
+    <value>點擊輸入框后同時按下按鈕（Backspace清除）。遊戲也會收到這些按鈕，所以請與當時遊戲不使用的按鈕組合。</value>
+  </data>
+  <data name="TrackerPadNone" xml:space="preserve">
+    <value>未檢測到控制器</value>
+  </data>
+  <data name="TrackerPadFound" xml:space="preserve">
+    <value>已檢測到控制器：{0}</value>
+  </data>
+  <data name="TrackerPadNextTab" xml:space="preserve">
+    <value>下一個標簽頁 / 視窗</value>
+  </data>
+  <data name="TrackerPadPrevTab" xml:space="preserve">
+    <value>上一個標簽頁 / 視窗</value>
+  </data>
+  <data name="TrackerPadSelectNext" xml:space="preserve">
+    <value>選擇下一個 👁</value>
+  </data>
+  <data name="TrackerPadSelectPrev" xml:space="preserve">
+    <value>選擇上一個 👁</value>
+  </data>
+  <data name="TrackerPadOpen" xml:space="preserve">
+    <value>打開選中的 👁</value>
+  </data>
+  <data name="TrackerPadShowMap" xml:space="preserve">
+    <value>打開 / 關閉區域地圖</value>
+  </data>
+  <data name="TrackerPadCloseDetails" xml:space="preserve">
+    <value>關閉 👁 視窗</value>
+  </data>
+  <data name="TrackerPadPress" xml:space="preserve">
+    <value>請按下…</value>
+  </data>
+  <data name="TabItemChestMap" xml:space="preserve">
+    <value>🗺寶箱地圖</value>
+  </data>
+  <data name="ChestMapReload" xml:space="preserve">
+    <value>重新載入</value>
+  </data>
+  <data name="ChestMapZoom" xml:space="preserve">
+    <value>縮放（Ctrl+滾輪）：</value>
+  </data>
+  <data name="ChestMapNone" xml:space="preserve">
+    <value>無法繪制本區域的地圖。</value>
+  </data>
+  <data name="ChestMapColItem" xml:space="preserve">
+    <value>道具</value>
+  </data>
+  <data name="ChestMapColStatus" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="ChestMapColKind" xml:space="preserve">
+    <value>寶箱</value>
+  </data>
+  <data name="ChestNormal" xml:space="preserve">
+    <value>普通</value>
+  </data>
+  <data name="ChestLockedTherion" xml:space="preserve">
+    <value>上鎖（泰里翁）</value>
+  </data>
+  <data name="ChestLockedTip" xml:space="preserve">
+    <value>紫色寶箱：上了鎖，只有泰里翁（盜賊）能打開，所以他必須在隊伍中。</value>
+  </data>
+  <data name="ChestLockedCount" xml:space="preserve">
+    <value>{0} 個上鎖（泰里翁）</value>
+  </data>
+  <data name="ChestMapFromSheet" xml:space="preserve">
+    <value>沒有本區域的地圖：列表來自社群表格（無編號）。</value>
+  </data>
+  <data name="ChestMapShowMap" xml:space="preserve">
+    <value>在小視窗中顯示區域地圖</value>
+  </data>
+  <data name="TrackerSecChests" xml:space="preserve">
+    <value>寶箱</value>
+  </data>
+  <data name="TrackerChestsHeader" xml:space="preserve">
+    <value>這里的寶箱</value>
+  </data>
+  <data name="GamePlanLoading" xml:space="preserve">
+    <value>正在根據遊戲檔案繪制地圖…</value>
+  </data>
+  <data name="GamePlanStatus" xml:space="preserve">
+    <value>根據遊戲檔案生成的道路地圖，顯示每個寶箱（帶編號）、隱藏道具（黃色菱形）、存檔點（藍色水晶）和頭目（☠）的準確位置。</value>
+  </data>
+  <data name="GamePlanNoGame" xml:space="preserve">
+    <value>未找到遊戲，無法根據其檔案繪制地圖。請啟動遊戲並點擊“重新載入”。</value>
+  </data>
+  <data name="GamePlanError" xml:space="preserve">
+    <value>無法根據遊戲檔案繪制地圖：{0}</value>
+  </data>
+  <data name="GamePlanNearest" xml:space="preserve">
+    <value>最近的寶箱：#{0} {1} · {2} 米</value>
+  </data>
+  <data name="GamePlanNoPosition" xml:space="preserve">
+    <value>遊戲打開時會顯示你的位置。</value>
+  </data>
+  <data name="ChestMarked" xml:space="preserve">
+    <value>已打開（已標記）</value>
+  </data>
+  <data name="MapMark" xml:space="preserve">
+    <value>標記為已打開</value>
+  </data>
+  <data name="MapUnmark" xml:space="preserve">
+    <value>取消標記</value>
+  </data>
+  <data name="MapFit" xml:space="preserve">
+    <value>適應</value>
+  </data>
+  <data name="MapFitTip" xml:space="preserve">
+    <value>顯示整張地圖</value>
+  </data>
+  <data name="MapFollow" xml:space="preserve">
+    <value>跟隨我</value>
+  </data>
+  <data name="MapFollowTip" xml:space="preserve">
+    <value>讓地圖以你的位置為中心（需要打開遊戲）</value>
+  </data>
+  <data name="MapChests" xml:space="preserve">
+    <value>寶箱</value>
+  </data>
+  <data name="MapHidden" xml:space="preserve">
+    <value>隱藏道具</value>
+  </data>
+  <data name="MapHideDone" xml:space="preserve">
+    <value>隱藏已完成</value>
+  </data>
+  <data name="MapHelp" xml:space="preserve">
+    <value>拖動移動 · 滾輪縮放 · 點擊標記查看詳情 · 右鍵標記為已打開</value>
+  </data>
+  <data name="MapHiddenItem" xml:space="preserve">
+    <value>隱藏道具</value>
+  </data>
+  <data name="MapPlan" xml:space="preserve">
+    <value>地圖 {0}</value>
+  </data>
+  <data name="MapChestNumber" xml:space="preserve">
+    <value>寶箱 #{0}</value>
+  </data>
+  <data name="MapYouAreHere" xml:space="preserve">
+    <value>你在這里</value>
+  </data>
+  <data name="MapMarkedTip" xml:space="preserve">
+    <value>存檔不會記錄你打開了哪些寶箱：請自己標記，標記會被記住。</value>
+  </data>
+  <data name="MapSavePoint" xml:space="preserve">
+    <value>存檔點</value>
+  </data>
+  <data name="MapBoss" xml:space="preserve">
+    <value>頭目</value>
+  </data>
+  <data name="MapLandmarks" xml:space="preserve">
+    <value>存檔點和頭目</value>
+  </data>
+  <data name="ChestOpened" xml:space="preserve">
+    <value>✔ 已打開</value>
+  </data>
+  <data name="ChestNotOpened" xml:space="preserve">
+    <value>✖ 尚未打開</value>
+  </data>
+  <data name="HiddenFound" xml:space="preserve">
+    <value>✔ 已找到</value>
+  </data>
+  <data name="HiddenNotFound" xml:space="preserve">
+    <value>✖ 尚未找到</value>
+  </data>
+  <data name="TabItemMissables" xml:space="preserve">
+    <value>⚠可錯過要素</value>
+  </data>
+  <data name="MissablesShowDone" xml:space="preserve">
+    <value>也顯示已完成的</value>
+  </data>
+  <data name="MissablesSummary" xml:space="preserve">
+    <value>剩余可錯過要素：{0} / {1}</value>
+  </data>
+  <data name="MissablesNone" xml:space="preserve">
+    <value>✔ 沒有剩余的可錯過要素。</value>
+  </data>
+  <data name="MissablesColZone" xml:space="preserve">
+    <value>區域</value>
+  </data>
+  <data name="MissablesColKind" xml:space="preserve">
+    <value>類型</value>
+  </data>
+  <data name="MissablesColWhat" xml:space="preserve">
+    <value>內容</value>
+  </data>
+  <data name="MissablesColNote" xml:space="preserve">
+    <value>時機 / 方法</value>
+  </data>
+  <data name="MissablesShowLost" xml:space="preserve">
+    <value>顯示已錯過的</value>
+  </data>
+  <data name="MissablesLostCount" xml:space="preserve">
+    <value>✖ 已錯過：{0}</value>
+  </data>
+  <data name="MissablesStateDone" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="MissablesStateLost" xml:space="preserve">
+    <value>已錯過：劇情已過了那個時間點</value>
+  </data>
+  <data name="MissablesStatePending" xml:space="preserve">
+    <value>未完成：仍可獲得</value>
+  </data>
+  <data name="MissablesKindChest" xml:space="preserve">
+    <value>寶箱</value>
+  </data>
+  <data name="MissablesKindHidden" xml:space="preserve">
+    <value>隱藏道具</value>
+  </data>
+  <data name="MissablesKindItem" xml:space="preserve">
+    <value>道具</value>
+  </data>
+  <data name="MissablesTip" xml:space="preserve">
+    <value>所有可能永久錯過而你還沒有的東西：可錯過的寶箱和隱藏道具、會消失的NPC的道具、弱點尚未全部揭示的可錯過敵人，以及頭目偷取。你所在的區域排在最前。“顯示已錯過的”會根據你的存檔，以灰色（✖）加入因章節或支線故事已結束而無法再獲得的內容。雙擊某行可在 📍 標簽頁中打開該區域。</value>
+  </data>
+  <data name="ZoneNone" xml:space="preserve">
+    <value>-</value>
+  </data>
+  <data name="ItemNotTracked" xml:space="preserve">
+    <value>-</value>
+  </data>
+  <data name="SolutionPurchase" xml:space="preserve">
+    <value>購買 / 偷取</value>
+  </data>
+  <data name="SolutionInquire" xml:space="preserve">
+    <value>探查 / 打聽</value>
+  </data>
+  <data name="SolutionGuide" xml:space="preserve">
+    <value>引導 / 誘惑</value>
+  </data>
+  <data name="SolutionChallenge" xml:space="preserve">
+    <value>比試 / 唆使</value>
+  </data>
+  <data name="SolutionEffectMoves" xml:space="preserve">
+    <value>{0} 前往{1}</value>
+  </data>
+  <data name="SolutionEffectGone" xml:space="preserve">
+    <value>{0} 消失</value>
+  </data>
+  <data name="SolutionEffectGuide" xml:space="preserve">
+    <value>可以引導 / 誘惑{0}</value>
+  </data>
+  <data name="SolutionEffectsTitle" xml:space="preserve">
+    <value>取決於解決方式：</value>
+  </data>
+  <data name="TrackerPadMapZoom" xml:space="preserve">
+    <value>小地圖：整張地圖 / 跟隨自己的近景</value>
+  </data>
+  <data name="EnemyOddsGone" xml:space="preserve">
+    <value>已不會在任何隨機戰鬥中出現（對應的劇情階段已過）。</value>
+  </data>
+  <data name="EnemyOddsHere" xml:space="preserve">
+    <value>在此處{0}的隨機戰鬥中出現。</value>
+  </data>
+  <data name="EnemyOddsLater" xml:space="preserve">
+    <value>劇情推進後在此處：{0}。</value>
+  </data>
+  <data name="EnemyOddsElsewhere" xml:space="preserve">
+    <value>目前出現於：{0}</value>
+  </data>
+  <data name="ZoneColOdds" xml:space="preserve">
+    <value>出現率</value>
+  </data>
+  <data name="HudHeader" xml:space="preserve">
+    <value>遊戲上的介面</value>
+  </data>
+  <data name="HudAdjust" xml:space="preserve">
+    <value>🗺 調整整個介面…</value>
+  </data>
+  <data name="HudTip" xml:space="preserve">
+    <value>同時顯示緊湊模式的所有視窗（追蹤、地圖、支線故事和 NPC 位置），可移動並調整大小。它們將始終在該處開啟，且只能在這裡更改。</value>
+  </data>
+  <data name="HudTitle" xml:space="preserve">
+    <value>調整介面</value>
+  </data>
+  <data name="HudHelp" xml:space="preserve">
+    <value>拖動各視窗可移動，拖動邊緣或角可調整大小。彈出視窗只按文字需要變大，最大不超過這裡設定的大小。</value>
+  </data>
+  <data name="HudSave" xml:space="preserve">
+    <value>儲存</value>
+  </data>
+  <data name="HudReset" xml:space="preserve">
+    <value>基本佈局</value>
+  </data>
+  <data name="HudResetTip" xml:space="preserve">
+    <value>將所有視窗恢復到原始位置（儲存後才生效）</value>
+  </data>
+  <data name="HudMap" xml:space="preserve">
+    <value>地圖</value>
+  </data>
+  <data name="HudDetail" xml:space="preserve">
+    <value>支線故事／資訊</value>
+  </data>
+  <data name="HudNpc" xml:space="preserve">
+    <value>NPC 位置</value>
+  </data>
+  <data name="QuestNpcMovedStep" xml:space="preserve">
+    <value>在支線故事進行中會移動到這裡。</value>
+  </data>
+  <data name="QuestNpcMovedDone" xml:space="preserve">
+    <value>完成支線故事後會在這裡。</value>
+  </data>
+  <data name="QuestNpcMovedSolution" xml:space="preserve">
+    <value>用「{0}」完成支線故事後會在這裡。</value>
+  </data>
+  <data name="QuestNpcRenamed" xml:space="preserve">
+    <value>現在的名字：{0}</value>
+  </data>
+  <data name="QuestNpcTip" xml:space="preserve">
+    <value>查看該 NPC 的位置</value>
+  </data>
+  <data name="StatLevel" xml:space="preserve">
+    <value>Lv.</value>
+  </data>
+  <data name="StatRawHP" xml:space="preserve">
+    <value>最大HP（基礎）</value>
+  </data>
+  <data name="StatRawSP" xml:space="preserve">
+    <value>最大SP（基礎）</value>
+  </data>
+  <data name="StatPhysAtk" xml:space="preserve">
+    <value>物理攻擊力 +</value>
+  </data>
+  <data name="StatPhysDef" xml:space="preserve">
+    <value>物理防禦力 +</value>
+  </data>
+  <data name="StatElemAtk" xml:space="preserve">
+    <value>屬性攻擊力 +</value>
+  </data>
+  <data name="StatElemDef" xml:space="preserve">
+    <value>屬性防禦力 +</value>
+  </data>
+  <data name="StatAccuracy" xml:space="preserve">
+    <value>命中 +</value>
+  </data>
+  <data name="StatEvasion" xml:space="preserve">
+    <value>迴避 +</value>
+  </data>
+  <data name="StatCritical" xml:space="preserve">
+    <value>暴擊 +</value>
+  </data>
+  <data name="StatSpeed" xml:space="preserve">
+    <value>行動速度 +</value>
+  </data>
+  <data name="ProgressTitle" xml:space="preserve">
+    <value>進度</value>
+  </data>
+  <data name="AboutCreator" xml:space="preserve">
+    <value>原作者:</value>
+  </data>
+  <data name="AboutModifiedBy" xml:space="preserve">
+    <value>修改者:</value>
+  </data>
+  <data name="AboutImprovedBy" xml:space="preserve">
+    <value>目前版本改進:</value>
+  </data>
+  <data name="AboutDataSource" xml:space="preserve">
+    <value>資料來源 {0}:</value>
+  </data>
+  <data name="CantSteal" xml:space="preserve">
+    <value>無法偷取</value>
+  </data>
+  <data name="HiddenRoom" xml:space="preserve">
+    <value>隱藏房間</value>
+  </data>
+  <data name="EverywherePlace" xml:space="preserve">
+    <value>所有地點</value>
+  </data>
+  <data name="UnknownPlaceName" xml:space="preserve">
+    <value>（無名地點）</value>
+  </data>
+  <data name="QuestTalkTo" xml:space="preserve">
+    <value>{0}（與{1}交談開始任務）</value>
+  </data>
+  <data name="QuestGiverOtherRegion" xml:space="preserve">
+    <value>委託人位於「{0}」，但遊戲將其歸類在「{1}」</value>
+  </data>
+  <data name="ChapterQuest" xml:space="preserve">
+    <value>支線故事: {0}</value>
+  </data>
+  <data name="ChapterShrine" xml:space="preserve">
+    <value>祠堂首領: {0}</value>
+  </data>
+  <data name="ChapterDanger" xml:space="preserve">
+    <value>{0}（僅限危險度{1}以上）</value>
+  </data>
+  <data name="TipMissableHere" xml:space="preserve">
+    <value>這裡有可能錯過的隱藏道具</value>
+  </data>
+  <data name="TipLastMissable" xml:space="preserve">
+    <value>最後一個可能錯過</value>
+  </data>
+  <data name="TipLastMissableMaybe" xml:space="preserve">
+    <value>最後一個或許會錯過（？）</value>
+  </data>
+  <data name="TipSecondLastMissable" xml:space="preserve">
+    <value>倒數第二個可能錯過</value>
+  </data>
+  <data name="MapPlanChest" xml:space="preserve">
+    <value>{0}號</value>
+  </data>
+  <data name="StatMaxHP" xml:space="preserve">
+    <value>最大HP +</value>
+  </data>
+  <data name="StatMaxSP" xml:space="preserve">
+    <value>最大SP +</value>
+  </data>
+  <data name="ItemWhereHeader" xml:space="preserve">
+    <value>取得地點</value>
+  </data>
+  <data name="ItemWhereButton" xml:space="preserve">
+    <value>在哪？</value>
+  </data>
+  <data name="ItemWhereTip" xml:space="preserve">
+    <value>查看此道具的取得地點</value>
+  </data>
+  <data name="ItemWhereNone" xml:space="preserve">
+    <value>寶箱、商店、NPC和敵人處均無法獲得：在主線劇情或支線故事中獲得。</value>
+  </data>
+  <data name="ItemWhereStart" xml:space="preserve">
+    <value>{0}的初始裝備</value>
+  </data>
+  <data name="ItemNotNeeded" xml:space="preserve">
+    <value>成就不需要</value>
+  </data>
+  <data name="ItemNotNeededTip" xml:space="preserve">
+    <value>— 成就不需要：三者（325、326、327）有其一即可</value>
+  </data>
+  <data name="ItemWhereDrop" xml:space="preserve">
+    <value>掉落率{0}%</value>
+  </data>
+</root>
